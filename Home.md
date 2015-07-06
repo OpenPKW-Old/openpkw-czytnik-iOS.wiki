@@ -5,7 +5,7 @@ https://trello.com/b/lzuEMRP3/openpkw-ios
 https://github.com/openpkw/openpkw-czytnik-iOS/wiki/Workflow
 
 ##Paper browser
-https://www.draw.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2FOpenPKW-mobile%2FO_Projekcie%2Fmaster%2FPaper%2520Browser%2FPaperBrowser_09_05_15.xml
+https://www.draw.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2FOpenPKW-Mobile%2FO_Projekcie%2Fmaster%2FPaper%2520Browser%2FPaperBrowser_18_06_15.xml
 
 Jak by nie dzialalo to na Google Drive jest (powinna byc) kopia.
 
