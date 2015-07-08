@@ -15,7 +15,6 @@
 
 ###Osoby do kontaktu w sprawie API
 * Marcin Marzec,     Skype:  mmarzec1
-* Adam Kowalewski
 
 ###Osoby do kontaktu w sprawie Testów
 * Ustalić
