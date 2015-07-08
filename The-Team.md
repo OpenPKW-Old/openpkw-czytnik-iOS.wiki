@@ -15,7 +15,7 @@
 
 ###Osoby do kontaktu w sprawie API
 * Marcin Marzec,     Skype:  mmarzec1
-* Adam Kowalewski, Skype: psw-gurupl 
+* Adam Kowalewski
 
 ###Osoby do kontaktu w sprawie Testów
 * Ustalić
